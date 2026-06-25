@@ -83,31 +83,34 @@ The project follows a complete data science workflow:
 
 ## 🏠 Home
 
-> Add Screenshot
+<img width="1845" height="923" alt="image" src="https://github.com/user-attachments/assets/8bb6dba5-2fec-4958-a1c8-1359319cfe4e" />
 
 ---
 
 ## 📈 Sales Dashboard
 
-> Add Screenshot
+<img width="1853" height="930" alt="image" src="https://github.com/user-attachments/assets/ecc3af03-f9a6-47af-bf05-e8e21d6e9ad1" />
 
 ---
 
 ## 👥 Customer Segmentation
 
-> Add Screenshot
+<img width="1847" height="927" alt="image" src="https://github.com/user-attachments/assets/fb4e0ec4-7b16-4e31-8f05-222688901da0" />
+
 
 ---
 
 ## 📅 Sales Forecasting
 
-> Add Screenshot
+<img width="1853" height="930" alt="image" src="https://github.com/user-attachments/assets/2d149d6e-9c12-4969-9b58-b3a62677a1a3" />
+
 
 ---
 
 ## 🛒 Product Recommendation
 
-> Add Screenshot
+<img width="1852" height="927" alt="image" src="https://github.com/user-attachments/assets/4d2049a8-51b4-46b2-89e9-936e0bc97a24" />
+
 
 ---
 
