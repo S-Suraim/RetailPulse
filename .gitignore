@@ -5,9 +5,6 @@
 __pycache__/
 *.pyc
 
-# Large datasets
-data/raw/
-data/processed/
 
 # Models
 models/*.pkl
