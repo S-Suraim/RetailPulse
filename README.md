@@ -16,7 +16,7 @@ An end-to-end Retail Analytics platform that leverages **Machine Learning**, **B
 
 ---
 
-# 🚀 Project Overview
+# 🚀 Project Overview https://retailpulse11.streamlit.app
 
 RetailPulse is a complete retail analytics solution built using **Python**, **Machine Learning**, and **Streamlit**. It transforms raw retail transaction data into actionable business insights through customer segmentation, demand forecasting, and product recommendation.
 
